@@ -1,0 +1,140 @@
+{
+  "siteName": "funmatchedwitchdoctor.com",
+  "filters": [
+    "обложка",
+    "характеристики",
+    "witch doctor",
+    "death ward"
+  ],
+  "items": [
+    {
+      "title": "Witch doctor",
+      "src": "assets/img/witch-doctor.svg",
+      "thumb": "assets/img/witch-doctor.svg",
+      "categories": [
+        "обложка"
+      ]
+    },
+    {
+      "title": "Witch doctor",
+      "src": "assets/img/witch-doctor.png",
+      "thumb": "assets/img/witch-doctor_thumb.jpg",
+      "categories": [
+        "обложка"
+      ]
+    },
+    {
+      "title": "shaman",
+      "src": "assets/img/shaman.png",
+      "thumb": "assets/img/shaman_thumb.jpg",
+      "categories": [
+        "witch doctor"
+      ]
+    },
+    {
+      "title": "ritual",
+      "src": "assets/img/ritual.png",
+      "thumb": "assets/img/ritual_thumb.jpg",
+      "categories": [
+        "характеристики"
+      ]
+    },
+    {
+      "title": "perice",
+      "src": "assets/img/perice.png",
+      "thumb": "assets/img/perice_thumb.jpg",
+      "categories": [
+        "характеристики"
+      ]
+    },
+    {
+      "title": "Paralyzing cask",
+      "src": "assets/img/paralyzing-cask.png",
+      "thumb": "assets/img/paralyzing-cask_thumb.jpg",
+      "categories": [
+        "характеристики"
+      ]
+    },
+    {
+      "title": "focused fire",
+      "src": "assets/img/focused-fire.png",
+      "thumb": "assets/img/focused-fire_thumb.jpg",
+      "categories": [
+        "характеристики"
+      ]
+    },
+    {
+      "title": "death ward swap",
+      "src": "assets/img/death-ward-swap.png",
+      "thumb": "assets/img/death-ward-swap_thumb.jpg",
+      "categories": [
+        "death ward",
+        "характеристики"
+      ]
+    },
+    {
+      "title": "cursed shot",
+      "src": "assets/img/cursed-shot.png",
+      "thumb": "assets/img/cursed-shot_thumb.jpg",
+      "categories": [
+        "характеристики"
+      ]
+    },
+    {
+      "title": "blood",
+      "src": "assets/img/blood.png",
+      "thumb": "assets/img/blood_thumb.jpg",
+      "categories": [
+        "характеристики"
+      ]
+    },
+    {
+      "title": "summon death ward",
+      "src": "assets/img/summon-death-ward.png",
+      "thumb": "assets/img/summon-death-ward_thumb.jpg",
+      "categories": [
+        "death ward"
+      ]
+    },
+    {
+      "title": "totem barrage",
+      "src": "assets/img/totem-barrage.png",
+      "thumb": "assets/img/totem-barrage_thumb.jpg",
+      "categories": [
+        "характеристики"
+      ]
+    },
+    {
+      "title": "дела идут отлично",
+      "src": "assets/img/дела-идут-отлично.png",
+      "thumb": "assets/img/дела-идут-отлично_thumb.jpg",
+      "categories": [
+        "witch doctor"
+      ]
+    },
+    {
+      "title": "несите меня кости",
+      "src": "assets/img/несите-меня-кости.png",
+      "thumb": "assets/img/несите-меня-кости_thumb.jpg",
+      "categories": [
+        "witch doctor"
+      ]
+    },
+    {
+      "title": "терпение и труд",
+      "src": "assets/img/терпение-и-труд.png",
+      "thumb": "assets/img/терпение-и-труд_thumb.jpg",
+      "categories": [
+        "witch doctor"
+      ]
+    },
+    {
+      "title": "то что доктор",
+      "src": "assets/img/то-что-доктор.png",
+      "thumb": "assets/img/то-что-доктор_thumb.jpg",
+      "categories": [
+        "witch doctor"
+      ]
+    }
+  ]
+}
